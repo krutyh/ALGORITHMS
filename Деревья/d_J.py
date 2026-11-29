@@ -18,8 +18,6 @@ for x in nums:
 
     pos = 0
     while True:
-        for i in range(len(vals)):
-            pass
         if x == vals[pos]:
             cnts[pos] += 1
             break
