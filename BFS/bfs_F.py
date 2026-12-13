@@ -1,12 +1,3 @@
-n = int(input())
-a = []
-for i in range(n):
-    row = list(map(int, input().split()))
-    a.append(row)
-
-color = [0] * n
-has_cycle = False
-
 def dfs(v):
     global has_cycle
     color[v] = 1
@@ -17,6 +8,15 @@ def dfs(v):
             elif color[to] == 0:
                 dfs(to)
     color[v] = 2
+
+n = int(input())
+a = []
+for i in range(n):
+    row = list(map(int, input().split()))
+    a.append(row)
+
+color = [0] * n
+has_cycle = False
 
 for i in range(n):
     if color[i] == 0:
